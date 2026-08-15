@@ -62,6 +62,7 @@ modules:
 **Custom user claim**
 
 This module checks if the JWT claim `sub` matches the user jid.
+**Note:** `sub` should be equal to the username, without the domain.
 To use a custom JWT claim:
 
 ```
